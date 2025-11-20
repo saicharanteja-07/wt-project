@@ -1,0 +1,17 @@
+:root{
+  --primary:#1E90FF;
+  --accent:#FFA500;
+}
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height:100vh; display:flex; flex-direction:column;
+  background: #f8fafc;
+}
+.hero-img{ height: 60vh; object-fit: cover; filter: brightness(.85); }
+.card { border-radius: 12px; }
+.navbar-brand { color: var(--primary) !important; }
+.carousel-caption { text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+footer { margin-top: auto; }
+@media (max-width: 576px){
+  .hero-img{ height: 40vh; }
+}

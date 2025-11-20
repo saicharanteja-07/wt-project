@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Packages — ExploreNow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">ExploreNow</a>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h3>Travel Packages</h3>
+    <div class="row g-4 mt-2" id="packagesGrid">
+      <!-- populated by JS -->
+    </div>
+  </main>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal fade" id="bookModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form id="bookForm">
+          <div class="modal-header">
+            <h5 class="modal-title">Book Package</h5>
+            <button class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <input type="hidden" id="pkgId">
+            <div class="mb-2">
+              <label class="form-label">Full name</label>
+              <input id="bkName" class="form-control" required>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Phone</label>
+              <input id="bkPhone" class="form-control" required>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Travelers</label>
+              <input id="bkCount" type="number" min="1" value="2" class="form-control" required>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Travel Date</label>
+              <input id="bkDate" type="date" class="form-control" required>
+            </div>
+            <div id="bookMsg"></div>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">Cancel</button>
+            <button class="btn btn-primary" type="submit">Confirm Booking</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-white border-top py-4 mt-auto">
+    <div class="container small text-center text-muted">© <span id="yearPkg"></span> ExploreNow</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById('yearPkg').innerText = new Date().getFullYear();</script>
+</body>
+</html>
